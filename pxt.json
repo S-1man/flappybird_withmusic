@@ -1,0 +1,29 @@
+{
+    "name": "flappybird_withmusic",
+    "description": "",
+    "dependencies": {
+        "core": "*",
+        "radio": "*",
+        "microphone": "*"
+    },
+    "files": [
+        "main.ts",
+        "README.md",
+        "main.blocks"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "branch": "stable9.0",
+        "tag": "v9.0.13",
+        "commits": "https://github.com/microsoft/pxt-microbit/commits/17a3884d322dc1fe64fc1feaa2c424f363d0b0a3",
+        "target": "9.0.13",
+        "pxt": "13.0.10",
+        "targetId": "microbit"
+    },
+    "supportedTargets": [
+        "microbit"
+    ],
+    "preferredEditor": "blocksprj"
+}
